@@ -1,2 +1,3 @@
 # Developer-Resources
-A list of Resources for Developers in all Levels!
+
+For now, there is nothing. See "Issues" for a list of tasks for all contributors!
